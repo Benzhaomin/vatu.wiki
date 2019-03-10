@@ -13,6 +13,7 @@ $ glxgears
 * https://www.phoronix.com/scan.php?page=news_item&px=Linux-4.20-Increase-AMD-GPU-TDP
 * https://github.com/BoukeHaarsma23/WattmanGTK
 * https://github.com/sibradzic/amdgpu-clocks
+* https://github.com/marazmista/radeon-profile
 * https://wiki.archlinux.org/index.php/Fan_speed_control#fancontrol
 * https://www.reddit.com/r/Amd/comments/8weeln/you_can_undervolt_vegas_in_linux_now/
 * https://www.reddit.com/r/Amd/comments/agwroj/how_to_overclock_your_amd_gpu_on_linux/
