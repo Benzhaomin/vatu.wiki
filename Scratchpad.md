@@ -21,7 +21,8 @@ $ glxgears
 * https://www.reddit.com/r/Amd/comments/a3ts41/linux_fan_controlundervoltoverclock_scripts_for/
 * https://www.reddit.com/r/linux_gaming/comments/a3tx46/linux_fan_controlundervoltoverclock_scripts_for/
 
-https://github.com/torvalds/linux/blob/master/drivers/gpu/drm/amd/amdgpu/amdgpu_pm.c
+
+https://github.com/torvalds/linux/blob/master/drivers/gpu/drm/amd/amdgpu/amdgpu_pm.c#L472
 
 ```
 cat /sys/class/drm/card0/device/hwmon/hwmon3/power1_cap
